@@ -43,7 +43,7 @@
     "@vitest/coverage-istanbul": "^5.0.0",
     "@vitest/coverage-v8": "^5.0.0",
     "husky": "9.1.7",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.0",
     "ultracite": "8.3.2",
     "vitest": "^5.0.0"
   },
