@@ -44,7 +44,7 @@
     "@vitest/coverage-v8": "^5.0.0",
     "husky": "9.1.7",
     "lint-staged": "17.7.1",
-    "ultracite": "8.4.1",
+    "ultracite": "8.4.2",
     "vitest": "^5.0.0"
   },
   "engines": {
