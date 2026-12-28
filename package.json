@@ -39,12 +39,12 @@
     "graphql-request": "^7.1.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@vitest/coverage-istanbul": "^5.0.0",
     "@vitest/coverage-v8": "^5.0.0",
     "husky": "9.1.7",
-    "lint-staged": "17.7.0",
-    "ultracite": "8.3.2",
+    "lint-staged": "17.7.1",
+    "ultracite": "8.4.1",
     "vitest": "^5.0.0"
   },
   "engines": {
